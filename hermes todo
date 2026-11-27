@@ -65,3 +65,116 @@ Making it mine
 - Next: an attention queue for everything overdue or waiting on me, and a night shift that prepares drafts overnight for my approval.
 
 Happy to explain any of these, and I'd love to hear what you use yours for.
+
+
+
+
+
+1. Die spannendsten Knowledge-Datenbanken
+
+
+
+
+
+
+
+
+
+
+LightRAG — mein Favorit für vernetztes Wissen
+
+Kombiniert Vektorsuche mit einem Knowledge Graph. Erkennt Entitäten und Beziehungen zwischen Informationen. Ideal für komplexe Projekte und vernetztes Wissen.
+Open Source · Self-hosted · GraphRAG · API
+
+
+
+
+
+
+
+
+
+
+
+
+RAGFlow — für große Dokumentenmengen
+
+Besonders interessant für PDFs, Tabellen, Scans, Handbücher und Unternehmensdokumente. Verarbeitet komplexe Dokumentstrukturen und bietet Quellenverweise.
+Open Source · Self-hosted · Dokumentenanalyse
+
+
+
+
+
+
+
+
+
+
+
+
+OpenViking — speziell für KI-Agenten
+
+Organisiert Wissen, Erinnerungen und Skills hierarchisch. Der Agent kann gezielt Informationen unterschiedlicher Detailtiefe abrufen.
+Native Hermes-Integration · Context Database
+
+
+
+
+
+
+
+
+
+
+
+
+Onyx — internes Unternehmens-Google
+
+Durchsucht verschiedene Wissensquellen über eine gemeinsame Oberfläche. Interessant für Unternehmen mit vielen unterschiedlichen Datenquellen.
+Self-hosted · Enterprise Search · Connectors
+
+
+
+
+
+
+
+
+
+
+
+
+AnythingLLM — einfacher Einstieg
+
+Dokumente hochladen, Wissensbereiche erstellen und direkt mit ihnen chatten. Deutlich weniger Infrastrukturaufwand als viele größere RAG-Systeme.
+Open Source · Lokal · Benutzerfreundlich
+
+
+
+
+
+
+
+
+
+
+
+
+Open Notebook — eigenes NotebookLM
+
+Forschungsprojekte, Dokumentensammlungen, Zusammenfassungen und Podcasts auf Basis eigener Quellen.
+Open Source · Self-hosted · Research
+
+Diese Projekte gehören aktuell zu den interessanteren selbst hostbaren Knowledge- und RAG-Systemen. 
+SelfHostMap+2
+
+2. Die nächste Stufe: selbstlernende Memory-Datenbanken
+Diese finde ich für Hermes fast noch interessanter als klassisches RAG.
+System	Besonderheit	Hermes-Plugin
+Hindsight	Lernt aus Erfahrungen und entwickelt Wissensmodelle	Ja
+Honcho	Lernt, wie du denkst und arbeitest	Ja
+OpenViking	Hierarchische Kontextverwaltung	Ja
+Supermemory	Semantische Erinnerungen und Wissensvernetzung	Ja
+Mem0	Extrahiert relevante Langzeiterinnerungen	Ja
+Graphiti	Zeitbasierter Knowledge Graph	Über MCP integrierbar
