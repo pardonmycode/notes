@@ -1,0 +1,67 @@
+Setup and cost
+
+It used to run on a MacBook Air that overheated and lived on the charger. Now it's on a Mac Studio (64 GB) that's on 24/7, and I control it from anywhere with Jump Desktop. That was cheaper than a 64 GB MacBook, and my laptop charges once a day at most. Everything private goes over Tailscale, so the only thing open to the internet is the one link the phone-call service needs.
+
+I pay for Claude Max ($200) and ChatGPT Pro ($200). Maybe overkill, but plans and limits change, and when a company drops a great model I want it right away. I use each model for what I think it's best at: Claude mostly builds, Codex reviews, and DeepSeek is pay-as-you-go for the booking bot and quick tests, because it's fast, cheap and doesn't overthink simple instructions. I mix and match models and tasks a lot, honestly just because I like testing things and learning what makes quality better or worse.
+
+Coding
+
+I say what I want in plain words, Hermes explains back what I'm actually asking for, then writes the prompts for Claude, Codex or DeepSeek, better than I ever could, using each company's latest docs. It runs the agents in the terminal, follows up, and checks the work before saying it's done. I didn't measure this properly, but I used to burn through my limits fast. Now I use about 50% of my weekly Claude limit and 30–40% of Codex, unless I lean on OpenAI's Astra model a lot.
+
+Learning
+
+It teaches me the way I like to learn, because it remembers how I talk to it. Databases used to feel like brain surgery to me: one small mistake and all the data is broken. I took the time to learn, following the official Supabase and Postgres docs. Now I've built my startup's own client portal running on live client data, and my Supabase is set up multi-tenant, so several clients share one database without ever seeing each other's data (it passed all 16 of my isolation tests): each client has its own walled-off section, every change is tested in a separate project first and reviewed by a model from another company, and backups are tested by actually restoring them.
+
+Things I built
+
+- A booking secretary for friends and family. They message my bot, and it books at lots of restaurants, confirms with the restaurant (it can even call), follows up, and can get them on a waitlist on the way. Only people on my list can use it, and row-level security in Postgres means each person can only see and change their own bookings. It asks before anything that costs money.
+
+- A learning site for students. I used to teach, so I built it to make my own teaching faster: courses, lessons, quizzes and exam practice. It also had a voice tutor, where a person would call an agent, and the agent would speak in any language the student was comfortable in and explain things on a whiteboard tool built for said agent. It was the closest thing to a 24/7 free tutor the students could get.
+
+- A news site (personal project, in progress) that keeps facts separate from predictions, gives predictions odds, and tracks how often it was right, so it learns from its own record.
+
+Work
+
+- Startup: It makes our Instagram content, posts it and runs the ads end to end, drafts email replies for me to approve, chases tasks, and preps me before client meetings.
+
+- Family business: it's connected to the company's ERP (Odoo), so I can ask "how were sales this month?" and get real answers.
+
+Personal
+
+- Investing: it watches my portfolio and tells me why a stock I own dropped or might go up. It never trades.
+
+- Health: when I was on four or five medications (my doctors set them), it handled timing, food and missed doses, and built one file of my history across hospitals so any doctor can catch up fast.
+
+- Cars: I have a couple of modified older cars on a custom service schedule. It tracks oils, shocks and other parts, and tells me when the oil I use is on sale.
+
+- Parts and shopping: I send photos of parts I can't identify. It identifies them, finds cheaper alternatives that fit, and drafts a haggling email to the supplier. It also finds the cheapest price on anything I'm buying.
+
+- Reminders that don't give up: it nudges me until I say it's done. I got this idea from a thread on Twitter (or Reddit). I don't remember who posted it, but thank you.
+
+- Plus fitness tracking, movies with the right subtitles and audio, and nightly backups it test-restores.
+
+It improves itself
+
+Every week it reviews what went right and wrong, tests the fixes, and saves the lessons, so the same mistake doesn't happen twice. Memory is Obsidian, local search (qmd) and a small plugin I built that pulls relevant past chats into each task. It beat Mem0 and LightRAG in my own test. Graphiti wouldn't run on my old setup, so that wasn't a fair comparison, and I'm re-testing it, Honcho and others on the Studio now.
+
+"Couldn't Claude Code or Codex do this?"
+
+Some of it, probably, and I could do most of it myself. But every task I do pulls me off something only I can do, and with Hermes I hand off ten things at once. Claude Code and Codex are built around coding sessions. Hermes is built around my whole day: it lives in Telegram and WhatsApp, runs on its own schedule, and mixes models from different companies. I talk to Opus 5.5, and if I ask for an image, Opus writes the prompt and Codex's image generation makes it, straight into my chat. A developer friend used to copy prompts by hand between Codex and Claude. Hermes does that on every task, and important work gets reviewed by a model from a different company. In about 230 reviews, the reviewer blocked the work 39 times and sent it back with fixes 34 times.
+
+Making it mine
+
+- Progress counter: one small card per background task with a progress bar, last step and time left, so I never have to ask "update?".
+
+- Local, uncensored models when I don't want one company's guardrails in the way.
+
+- Fixing it myself: when I hit bugs, I didn't wait for a fix like I would with something like GrokBot. I patched them and opened a PR. Merged or not, my copy works.
+
+- Wind down (building now): the built-in /pause only blocks new work. Mine parks every running task at its nearest checkpoint within about 2 minutes and resumes it after a restart, with nothing lost.
+
+- Harness lab (testing now): I run different coding-agent setups on the same real bugs to see which ones stop the AI from saying "done" when it isn't. The plain setup fixed 5 of 12 and wrongly claimed done on 6, so there's a lot to win here.
+
+- Practice kits for each specialist (building): every specialist bot gets a playbook, about 20 practice tasks with known right answers, and a score. A change to its setup only stays if the score goes up, otherwise it gets rolled back.
+
+- Next: an attention queue for everything overdue or waiting on me, and a night shift that prepares drafts overnight for my approval.
+
+Happy to explain any of these, and I'd love to hear what you use yours for.
