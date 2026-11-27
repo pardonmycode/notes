@@ -178,3 +178,52 @@ OpenViking	Hierarchische Kontextverwaltung	Ja
 Supermemory	Semantische Erinnerungen und Wissensvernetzung	Ja
 Mem0	Extrahiert relevante Langzeiterinnerungen	Ja
 Graphiti	Zeitbasierter Knowledge Graph	Über MCP integrierbar
+
+
+
+4. Mein ultimativer Hermes Knowledge Stack
+So würde ich mir ein persönliches Second Brain aufbauen:
+Hermes Agent
+Zentrale Intelligenz
+
+Hindsight
+Erfahrungen & Langzeitgedächtnis
+
+LightRAG
+Vernetztes Fachwissen
+
+RAGFlow
+Dokumente & PDFs
+
+Obsidian
+Lesbares persönliches Wiki
+
+
+
+Wissensquellen
+Websites · PDFs · E-Mails · GitHub · Notizen · Projekte
+
+Dazu passen folgende technische Bausteine:
+Komponente	Software
+Vektordatenbank	Qdrant
+Graphdatenbank	Neo4j
+Dokumentenextraktion	Docling
+Web-Crawling	Crawl4AI
+Embedding-Modell	BGE-M3
+Lokale KI-Modelle	Ollama
+Automatisierung	n8n
+Dashboard	Hermy HQ
+
+5. Was Hermes damit autonom machen könnte
+- Jede Nacht interessante GitHub-Projekte recherchieren und neues Wissen indexieren.
+- Aus vergangenen Aufgaben lernen und wiederkehrende Fehler erkennen.
+- Automatisch ein persönliches Wiki pflegen.
+- Widersprüche zwischen alten und neuen Informationen erkennen.
+- Hunderte technische Dokumentationen durchsuchen.
+- Wissen zwischen spezialisierten Agenten teilen.
+- Eigene Skills auf Grundlage gesammelter Erfahrungen verbessern.
+Ich würde mit Hindsight + LightRAG anfangen. Hindsight für das lernende Gedächtnis und LightRAG für deine eigentliche Wissensdatenbank.
+
+RAGFlow würde ich erst ergänzen, wenn du wirklich viele komplexe Dokumente verarbeiten möchtest. Du brauchst nicht sofort zehn verschiedene Datenbanken.
+
+Die vorgeschlagene Kombination ist mein Architekturentwurf, kein fertig getestetes Komplettpaket. Insbesondere die automatische Synchronisierung zwischen den Systemen müsste über APIs, MCP oder eigene Hermes-Skills eingerichtet werden.
